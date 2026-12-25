@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "DbgamingLive",
     "password": "malik123",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "peacemc-m5rw.aternos.me",
